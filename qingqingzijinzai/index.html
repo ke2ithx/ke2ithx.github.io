@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青青子衿在线免费观看_青青子衿高清剧集播放_青青子衿在线观看平台</title>
+<meta name="description" content="青青子衿在线免费观看官方频道，提供青青子衿高清剧集在线播放、分集剧情解析、演员角色介绍与追剧更新提醒，畅享流畅观看体验。">
+<meta name="keywords" content="青青子衿在线免费观看,青青子衿高清剧集播放,青青子衿在线观看平台">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1c3f61;
+  --brand-soft:#e7eff7;
+  --accent:#c8792f;
+  --accent-soft:#fbf1e4;
+  --ink:#1f2933;
+  --ink-2:#4a5765;
+  --line:#d8e1ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,41,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;letter-spacing:.3px}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ===== 顶栏 ===== */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem;list-style:none}
+nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav a.active{background:var(--brand);color:#fff}
+
+/* ===== 英雄区 ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#17334c 0%,#2f5d8a 58%,#3f7fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(200,121,47,.34),transparent 52%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3rem 0 3.2rem;
+}
+.hero h1{color:#fff;margin-bottom:.9rem}
+.hero h1 span{color:#f6c98e}
+.hero p{color:#dbe7f2;font-size:1.02rem;margin-bottom:1.4rem;max-width:36rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.hero-tags span{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);
+  padding:.22rem .7rem;border-radius:999px;font-size:.82rem;color:#eaf2f9;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.66rem 1.25rem;border-radius:11px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b56a24;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(200,121,47,.32);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(8,20,32,.42);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* ===== 数据条 ===== */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;text-align:center}
+.stats-grid strong{display:block;font-size:1.5rem;color:var(--brand-deep);letter-spacing:.5px}
+.stats-grid small{color:var(--ink-2);font-size:.85rem}
+
+/* ===== 通用 section ===== */
+section{padding:3rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);background:var(--accent-soft);padding:.15rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--ink-2);margin-top:.6rem;font-size:.98rem}
+
+/* ===== 剧集卡片 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:360px}
+.search-box input{
+  flex:1;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  padding:.55rem 1rem;border:none;border-radius:10px;background:var(--brand);color:#fff;
+  font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.36rem .85rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.ep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.ep-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.ep-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cfe2}
+.ep-card figure{position:relative;overflow:hidden}
+.ep-card figure img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s}
+.ep-card:hover figure img{transform:scale(1.045)}
+.ep-badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(28,63,97,.9);color:#fff;
+  font-size:.75rem;padding:.14rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.ep-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.ep-body h3{font-size:1rem;margin-bottom:.35rem}
+.ep-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.ep-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-size:.82rem;color:var(--ink-2)}
+.ep-actions{display:flex;gap:.4rem;margin-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;font-size:.8rem;
+  padding:.28rem .6rem;cursor:pointer;color:var(--ink-2);transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a35f1e}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 剧情解析 ===== */
+.story-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.story-text p{margin-bottom:1rem;color:var(--ink-2);font-size:.97rem}
+.story-text p strong{color:var(--brand-deep)}
+.story-aside{display:grid;gap:1rem}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:0 2px 10px rgba(31,41,51,.04);
+}
+.aside-card h3{font-size:1rem;margin-bottom:.5rem;color:var(--brand-deep)}
+.aside-card ul{list-style:none}
+.aside-card li{font-size:.9rem;color:var(--ink-2);padding:.32rem 0;border-bottom:1px dashed #e9eff5}
+.aside-card li:last-child{border-bottom:none}
+.aside-card li span{color:var(--accent);font-weight:700;margin-right:.4rem}
+
+/* ===== 角色 ===== */
+.role-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.2rem}
+.role-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:box-shadow .2s,transform .2s;
+}
+.role-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.role-card img{
+  width:76px;height:76px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;
+  border:3px solid var(--brand-soft);
+}
+.role-card h3{font-size:1rem;margin-bottom:.15rem}
+.role-card .role-tag{font-size:.8rem;color:var(--accent);margin-bottom:.5rem}
+.role-card p{font-size:.86rem;color:var(--ink-2)}
+
+/* ===== 资讯 ===== */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:94px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#b9cfe2;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;line-height:1.5}
+.news-item h3{font-size:.98rem;margin-bottom:.25rem}
+.news-item p{font-size:.88rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.97rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a div{padding:0 1.1rem 1rem}
+
+/* ===== 互动条 ===== */
+.action-bar{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand));
+  border-radius:18px;color:#fff;padding:2rem;display:flex;flex-wrap:wrap;
+  gap:1.2rem;justify-content:space-between;align-items:center;
+}
+.action-bar h2{color:#fff;margin-bottom:.3rem}
+.action-bar p{color:#d6e4f0;font-size:.92rem}
+.action-btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.action-btns .btn-ghost{border-color:rgba(255,255,255,.55)}
+
+/* ===== 页脚 ===== */
+footer{background:#14283c;color:#b9cddd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer p{font-size:.88rem;color:#a8c0d4}
+footer ul{list-style:none}
+footer li{font-size:.88rem;padding:.2rem 0}
+footer a{color:#b9cddd}
+footer a:hover{color:#f6c98e}
+.footer-bottom{border-top:1px solid #24405a;padding-top:1rem;font-size:.82rem;color:#87a2b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ===== 返回顶部 & toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1f2933;color:#fff;padding:.6rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0}
+  .story-wrap{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(31,41,51,.1);
+    padding:.6rem .8rem 1rem;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{padding:.6rem .8rem;font-size:.95rem}
+  .hero-figure{order:-1}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem;padding:1.2rem 0}
+  section{padding:2.2rem 0}
+  .action-bar{padding:1.4rem;border-radius:14px}
+  .news-item{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">青</span>
+      <span>青青子衿在线免费观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#episodes" class="active">剧集播放</a></li>
+        <li><a href="#story">剧情解析</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#news">追剧资讯</a></li>
+        <li><a href="#faq">观看问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">青青子衿在线免费观看<span>，一场关于理想与心动的清雅叙事</span></h1>
+        <p>在「青青子衿在线免费观看」官方频道，你可以顺畅追完每一集高清剧集。我们把校园书声、少年意气与细腻情感重新剪辑成一段段可回看的时光，让喜欢青春群像故事的你，随时打开、随时沉浸。</p>
+        <div class="hero-tags">
+          <span>青春群像</span>
+          <span>高清剧集</span>
+          <span>分集剧情</span>
+          <span>角色档案</span>
+          <span>追剧提醒</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">立即在线观看</a>
+          <a class="btn btn-ghost" href="#story">先读剧情解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=80" alt="青青子衿在线免费观看青春校园剧集主视觉，学生在校园林荫道上交谈" loading="eager" width="1100" height="756">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div><strong>38</strong><small>已上线剧集</small></div>
+      <div><strong>4.8</strong><small>观众综合评分</small></div>
+      <div><strong>2160P</strong><small>高清画质档位</small></div>
+      <div><strong>每日</strong><small>更新与提醒</small></div>
+    </div>
+  </div>
+
+  <!-- 剧集播放 -->
+  <section id="episodes" aria-labelledby="epTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">剧集播放</span>
+        <h2 id="epTitle">青青子衿在线免费观看 · 分集片单</h2>
+        <p>按主题快速筛选你想回看的集数。每一集都配有清晰的剧情提示与角色线索，方便你挑选合适的观看顺序；输入关键词即可即时过滤片单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="epSearch" placeholder="搜索集数或剧情关键词，如：课堂、书法" aria-label="搜索剧集">
+          <button type="button" id="epSearchBtn">搜索</button>
+        </div>
+        <div class="filter-chips" role="group" aria-label="剧集主题筛选">
+          <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="校园" aria-pressed="false">校园</button>
+          <button class="chip" data-filter="成长" aria-pressed="false">成长</button>
+          <button class="chip" data-filter="情感" aria-pressed="false">情感</button>
+          <button class="chip" data-filter="群像" aria-pressed="false">群像</button>
+        </div>
+      </div>
+
+      <div class="ep-grid" id="epGrid">
+        <article class="ep-card" data-tags="校园 群像" data-text="初入书院 课堂 书法 少年意气">
+          <figure>
+            <span class="ep-badge">第 1 集</span>
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="青青子衿在线免费观看第一集剧照，学生初入书院课堂" loading="lazy" width="700" height="394">
+          </figure>
+          <div class="ep-body">
+            <h3>第 1 集 · 初入书院</h3>
+            <p>新生报到的清晨，书院长廊里人声渐起。一场关于书法作业的小误会，让几位性格迥异的少年第一次坐到同一张桌前。</p>
+            <div class="ep-meta"><span>45 分钟</span><span>2160P 高清</span></div>
+            <div class="ep-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tags="校园 成长" data-text="晨读风波 晨读 竞争 自我怀疑">
+          <figure>
+            <span class="ep-badge">第 2 集</span>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=80" alt="青青子衿在线免费观看第二集剧照，晨读时的书房与书桌" loading="lazy" width="700" height="394">
+          </figure>
+          <div class="ep-body">
+            <h3>第 2 集 · 晨读风波</h3>
+            <p>晨读评比临近，主角因一次失误陷入自我怀疑。同伴用一册旧笔记帮他重新找回节奏，也在无意间埋下新的线索。</p>
+            <div class="ep-meta"><span>44 分钟</span><span>2160P 高清</span></div>
+            <div class="ep-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tags="情感 校园" data-text="长廊雨声 长廊 雨天 心事 陪伴">
+          <figure>
+            <span class="ep-badge">第 3 集</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="青青子衿在线免费观看第三集剧照，雨中校园长廊" loading="lazy" width="700" height="394">
+          </figure>
+          <div class="ep-body">
+            <h3>第 3 集 · 长廊雨声</h3>
+            <p>连日的雨把课程挤到长廊下。两个人站在屋檐边等雨停，话题从功课聊到未来，情绪在雨声里慢慢变得清晰。</p>
+            <div class="ep-meta"><span>46 分钟</span><span>2160P 高清</span></div>
+            <div class="ep-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b>203</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tags="成长 群像" data-text="社团招新 社团 选择 集体 分工">
+          <figure>
+            <span class="ep-badge">第 4 集</span>
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80" alt="青青子衿在线免费观看第四集剧照，社团招新现场人群" loading="lazy" width="700" height="394">
+          </figure>
+          <div class="ep-body">
+            <h3>第 4 集 · 社团招新</h3>
+            <p>社团招新让少年们第一次面对真正的选择。有人想留下来证明自己，有人想换个方向重新开始，群像关系由此展开。</p>
+            <div class="ep-meta"><span>43 分钟</span><span>2160P 高清</span></div>
+            <div class="ep-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b>77</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tags="情感 成长" data-text="旧信 一封信 家族 秘密 误会">
+          <figure>
+            <span class="ep-badge">第 5 集</span>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80" alt="青青子衿在线免费观看第五集剧照，摊开的旧信与钢笔" loading="lazy" width="700" height="394">
+          </figure>
+          <div class="ep-body">
+            <h3>第 5 集 · 未寄出的旧信</h3>
+            <p>一叠旧信把故事引向更早的年月。被误解的决定、没有说出口的告别，让当下的关系出现微妙的裂缝与和解机会。</p>
+            <div class="ep-meta"><span>47 分钟</span><span>2160P 高清</span></div>
+            <div class="ep-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b>164</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tags="群像 校园" data-text="毕业季 合影 告别 选择 未来">
+          <figure>
+            <span class="ep-badge">第 6 集</span>
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=80" alt="青青子衿在线免费观看第六集剧照，毕业季校园合影" loading="lazy" width="700" height="394">
+          </figure>
+          <div class="ep-body">
+            <h3>第 6 集 · 毕业合影</h3>
+            <p>合影那天阳光很好，所有人都在笑。真正的告别却藏在散场之后，几个人站在门口，谁也没先说再见。</p>
+            <div class="ep-meta"><span>48 分钟</span><span>2160P 高清</span></div>
+            <div class="ep-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <b>241</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的集数，换个关键词试试，例如「课堂」「社团」「合影」。</p>
+
+      <div class="action-bar" style="margin-top:1.8rem">
+        <div>
+          <h2>把喜欢的集数留在收藏夹</h2>
+          <p>点击卡片上的点赞与收藏，状态会即时保存在当前页面，方便你下次回来继续追「青青子衿在线免费观看」。</p>
+        </div>
+        <div class="action-btns">
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-primary" type="button" id="shareBtn">分享给追剧好友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧情解析 -->
+  <section id="story" aria-labelledby="storyTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">剧情解析</span>
+        <h2 id="storyTitle">为什么值得看青青子衿在线免费观看</h2>
+        <p>它并不急着给答案，而是把成长里的犹豫、较劲和靠近摊开给你看。以下三条线索，是理解这部剧最舒服的入口。</p>
+      </div>
+      <div class="story-wrap">
+        <div class="story-text">
+          <p><strong>第一条线索是「书院日常」。</strong>剧集把大量镜头留给了课堂、抄书、晨读和值日这些平常事。看似琐碎，却正是人物关系生长的地方。一次作业互评、一次黑板报分工，都能让观众看到角色性格的棱角，也让「青青子衿在线免费观看」的观看体验更像是在回看一段真实的青春。</p>
+          <p><strong>第二条线索是「理想与现实的距离」。</strong>少年们各有想去的方向，也有人暂时不知道自己想成为什么样的人。剧集没有把选择写成非黑即白，而是让他们在试错中慢慢调整。正因如此，很多观众在看完某几集后会自发写长评，讨论自己当年的选择。</p>
+          <p><strong>第三条线索是「克制的表达」。</strong>情感线几乎不靠直白台词推动，更多是借一把伞、一册笔记、一句没说完的话来完成。这种留白式处理让青青子衿在线免费观看的剧集更有回味空间，也适合和二刷三刷，重新发现第一次没注意到的细节。</p>
+          <p>从节奏上看，前六集以建立关系为主，中段逐渐把矛盾推向前台，后段则集中处理人物之间的误会与和解。无论你是想找一部轻松的校园群像剧，还是想认真聊聊成长，这份片单都能给出足够具体的内容支撑。</p>
+        </div>
+        <aside class="story-aside">
+          <div class="aside-card">
+            <h3>观看前后指南</h3>
+            <ul>
+              <li><span>01</span>先看第 1 至 3 集，建立角色印象</li>
+              <li><span>02</span>第 4 集适合了解群像关系走向</li>
+              <li><span>03</span>第 5 集建议安静时单独观看</li>
+              <li><span>04</span>第 6 集适合与朋友一起讨论</li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>观看关键词</h3>
+            <p>书院日常 · 少年意气 · 群像关系 · 克制情感 · 成长选择。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">角色档案</span>
+        <h2 id="rolesTitle">青青子衿在线免费观看 · 主要人物</h2>
+        <p>人物是这部剧的骨架。了解他们各自的坚持与软肋，会让每一场对手戏都更有分量。</p>
+      </div>
+      <div class="role-grid">
+        <div class="role-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="青青子衿在线免费观看角色档案，女学生形象头像" loading="lazy" width="200" height="200">
+          <h3>沈书棠</h3>
+          <p class="role-tag">书院新生 · 主视角</p>
+          <p>做事认真到有点固执，习惯把情绪写在笔记本里。她的成长是把「想赢」慢慢变成「想留下些什么」。</p>
+        </div>
+        <div class="role-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="青青子衿在线免费观看角色档案，男学生形象头像" loading="lazy" width="200" height="200">
+          <h3>陆清和</h3>
+          <p class="role-tag">书法社 · 同伴</p>
+          <p>看起来散漫，实则观察细致。他擅长在别人慌乱时递上一句轻描淡写的话，是全剧的情绪缓冲带。</p>
+        </div>
+        <div class="role-card">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="青青子衿在线免费观看角色档案，社团学姐形象头像" loading="lazy" width="200" height="200">
+          <h3>林知遥</h3>
+          <p class="role-tag">社团学姐 · 引路者</p>
+          <p>做事利落，说话直接。她并不完美，也会在关键时刻犹豫，这让「学姐」这个身份格外真实。</p>
+        </div>
+        <div class="role-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="青青子衿在线免费观看角色档案，新生少年形象头像" loading="lazy" width="200" height="200">
+          <h3>周砚</h3>
+          <p class="role-tag">新生 · 竞争者</p>
+          <p>目标明确，习惯用成绩证明自己。与主角从较劲到互相理解，是群像关系里最有张力的一条线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧资讯 -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">追剧资讯</span>
+        <h2 id="newsTitle">青青子衿在线免费观看最新动态</h2>
+        <p>更新节奏、幕后花絮与观众讨论，集中放在这里，方便你追剧时不错过任何一条值得留意的消息。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-03">12 / 03</time>
+          <div>
+            <h3>高清片源完成新一轮画质优化</h3>
+            <p>本次调整针对夜景与室内课堂场景，提升了暗部细节。使用青青子衿在线免费观看时，建议在网络稳定环境下选择最高画质档位。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-02">12 / 02</time>
+          <div>
+            <h3>第 6 集「毕业合影」讨论度上升</h3>
+            <p>散场后的那段沉默被不少观众称为全剧最动人的一分钟。围绕角色各自去向的讨论，也让更多新观众开始关注青青子衿在线免费观看。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-30">11 / 30</time>
+          <div>
+            <h3>幕后：一场雨戏拍了整整两天</h3>
+            <p>第三集的长廊雨戏采用实景拍摄，为捕捉自然雨声反复调整机位。画面里的潮湿感，是团队在现场等待出来的。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">11 / 28</time>
+          <div>
+            <h3>分集剧情提示已全面补齐</h3>
+            <p>现在每一集都附有简短的剧情提示与主题标签，方便你在青青子衿在线免费观看页面上快速筛选想回看的片段。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">观看问答</span>
+        <h2 id="faqTitle">关于青青子衿在线免费观看的常见问题</h2>
+        <p>点击问题即可展开答案，覆盖观看、筛选、收藏与画质四个方面的注意事项。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><div>页面保持每日更新节奏，新集数上线后会在片单中补入对应卡片，并在「追剧资讯」中同步说明，方便你在青青子衿在线免费观看页面第一时间看到变化。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的集数？<span class="ico">+</span></button>
+          <div class="faq-a"><div>可以使用片单上方的搜索框，输入集数编号或剧情关键词，例如「课堂」「社团」「合影」；也可以点击主题标签筛选，两种方式可以配合使用。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="ico">+</span></button>
+          <div class="faq-a"><div>点赞与收藏的状态会在当前页面内即时反馈，按钮样式与数字会随之变化，方便你确认操作是否生效。刷新页面后状态会重置，建议同时使用复制链接保存喜欢的片单入口。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看时对网络有什么建议？<span class="ico">+</span></button>
+          <div class="faq-a"><div>高清画质对带宽有一定要求。如果出现加载缓慢，可以先切换到较低画质档位，待网络稳定后再切回高清，这样观看体验会更连贯。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>青青子衿在线免费观看</h3>
+        <p>专注剧集播放、分集剧情解析与角色档案整理，为喜欢青春群像故事的观众提供清晰、舒适的观看入口。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#episodes">剧集播放</a></li>
+          <li><a href="#story">剧情解析</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#news">追剧资讯</a></li>
+          <li><a href="#faq">观看问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看提示</h3>
+        <ul>
+          <li>推荐在网络稳定环境观看高清剧集</li>
+          <li>片单支持关键词搜索与主题筛选</li>
+          <li>点赞与收藏状态即时可见</li>
+          <li>如遇显示异常可刷新页面重试</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青青子衿在线免费观看 · 本站内容为剧集展示与剧情介绍</span>
+      <span>关键词：青青子衿在线免费观看 · 青青子衿高清剧集播放</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('epSearch');
+  var searchBtn = document.getElementById('epSearchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.ep-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var body = card.querySelector('p').textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1 || title.indexOf(q) !== -1 || body.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.querySelector('b').textContent, 10) || 0;
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('b').textContent = on ? (base + 1) : base;
+      btn.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '已记录你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可分享给好友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    }else{
+      showToast('可复制本页链接后，通过聊天工具分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青青子衿在线免费观看",
+  "url": "https://example.com/qingqingzijin",
+  "description": "青青子衿在线免费观看官方频道，提供高清剧集在线播放、分集剧情解析、角色档案与追剧资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/qingqingzijin?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "青青子衿在线免费观看",
+    "description": "专注青春群像剧集展示与剧情介绍的内容站点"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
